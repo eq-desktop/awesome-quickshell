@@ -92,6 +92,11 @@ A collection of great quickshell shells! Thanks for the idea Flatbread1!
 > Nixos configuration feat. kurukurubar
 <img src="./assets/Zaphkiel.jpg" width="500">
 
+### [yet-another-dynamic-island](https://github.com/psycocodes/yet-another-dynamic-island)
+`hyprland` `apple` `unique`
+> A dynamic island for Hyprland that sits over your bar: media, Wi-Fi/Bluetooth, phone calls via KDE Connect, calendar, markdown to-do list, file shelf and wallpaper-based theming.
+<img src="./assets/yet-another-dynamic-island.png" width="500">
+
 ## Contributing
 Feel free to open a PR to add new shells.
 Requirements:
