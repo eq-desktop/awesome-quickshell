@@ -92,6 +92,11 @@ A collection of great quickshell shells! Thanks for the idea Flatbread1!
 > Nixos configuration feat. kurukurubar
 <img src="./assets/Zaphkiel.jpg" width="500">
 
+### [Minecraft Native Shell](https://github.com/adilsongrima1-beep/minecraft-native-shell)
+`hyprland` `unique` `customizable`
+> A Minecraft-inspired desktop shell with a Creative Inventory launcher, survival HUD, hotbar, advancement notifications and multi-monitor support.
+<img src="./assets/MinecraftNativeShell.png" width="500">
+
 ## Contributing
 Feel free to open a PR to add new shells.
 Requirements:
