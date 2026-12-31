@@ -82,6 +82,11 @@ A collection of great quickshell shells! Thanks for the idea Flatbread1!
 > A sleek and minimal desktop shell thoughtfully crafted for Wayland.
 <img src="./assets/noctalia.png" width="500">
 
+### [Pentad](https://github.com/maxxxbond/pentad)
+`hyprland` `customizable` `user-friendly`
+> A complete desktop shell for Hyprland with file tools, capture and a live island
+<img src="./assets/Pentad.png" width="500">
+
 ### [Sleex](https://www.axos-project.com/docs/guides/sleex)
 `hyprland` `AI` `material`
 > The shell of the third desktop environement of AxOS
